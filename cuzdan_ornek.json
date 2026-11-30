@@ -1,0 +1,3795 @@
+{
+  "chain_id": 1,
+  "block": 26512366,
+  "block_hash": "0x12d4daa761b39c61aba8a3318ab251524e935bb2e30fa38444e3defc61ff64c7",
+  "block_timestamp_utc": 1795852535,
+  "head_at_end": 26512366,
+  "still_at_sampled_head": true,
+  "elapsed_seconds": 2.785,
+  "assumptions": {
+    "gas_limit": 500000,
+    "max_fee_per_gas_wei": 1089069304,
+    "priority_wei": 1000000000,
+    "extra_cost_wei": 0,
+    "total_cost_budget_wei": 544534652000000,
+    "slippage_bps": 30,
+    "minimum_profit_wei": 100000000000000
+  },
+  "attempts": 180,
+  "quoted": 180,
+  "quote_errors": 0,
+  "passes_at_sampled_block": 0,
+  "ready_for_execution": false,
+  "candidates_for_simulation": [],
+  "public_wallet": {
+    "address": "0x0000000000000000000000000000000000000001",
+    "weth_balance_wei": 315467499812967004,
+    "eth_balance_wei": 57256761534519935099
+  },
+  "best": {
+    "route": [
+      "WETH",
+      "USDC",
+      "WETH"
+    ],
+    "fees": [
+      100,
+      500
+    ],
+    "amount_in_wei": 10000000000000000,
+    "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+    "amount_out_wei": 9997796847815080,
+    "quoted_net_after_budget_wei": -546737804184920,
+    "minimum_output_wei": 10644534652000000,
+    "passes_profit_floor": false,
+    "quote_gas": 177313,
+    "wallet_budget_covers": true
+  },
+  "quotes": [
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9997796847815080,
+      "quoted_net_after_budget_wei": -546737804184920,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 177313,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        100,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064dac17f958d2ee523a2206206994597c13d831ec7000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9997758132206717,
+      "quoted_net_after_budget_wei": -546776519793283,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 270034,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        500,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4dac17f958d2ee523a2206206994597c13d831ec7000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9995944305242622,
+      "quoted_net_after_budget_wei": -548590346757378,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 270060,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        100,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064dac17f958d2ee523a2206206994597c13d831ec7000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9995932038936315,
+      "quoted_net_after_budget_wei": -548602613063685,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269889,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        100,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064dac17f958d2ee523a2206206994597c13d831ec7000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9995732747193061,
+      "quoted_net_after_budget_wei": -548801904806939,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269671,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        100,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064dac17f958d2ee523a2206206994597c13d831ec70001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9995628878562235,
+      "quoted_net_after_budget_wei": -548905773437765,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 270065,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064dac17f958d2ee523a2206206994597c13d831ec70001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9995565571730158,
+      "quoted_net_after_budget_wei": -548969080269842,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 171942,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        100,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480000646b175474e89094c44da98b954eedeac495271d0f0001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9995039490563955,
+      "quoted_net_after_budget_wei": -549495161436045,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 264201,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        3000,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8dac17f958d2ee523a2206206994597c13d831ec7000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9994902063024414,
+      "quoted_net_after_budget_wei": -549632588975586,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269981,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        100,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064dac17f958d2ee523a2206206994597c13d831ec70000646b175474e89094c44da98b954eedeac495271d0f0001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9994886419004111,
+      "quoted_net_after_budget_wei": -549648232995889,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 259399,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        500,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4dac17f958d2ee523a2206206994597c13d831ec70001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9993815891475800,
+      "quoted_net_after_budget_wei": -550718760524200,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 270091,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9993431283180933,
+      "quoted_net_after_budget_wei": -551103368819067,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 177596,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        100,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480000646b175474e89094c44da98b954eedeac495271d0f000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9993108532909594,
+      "quoted_net_after_budget_wei": -551426119090406,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 265495,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        100,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064dac17f958d2ee523a2206206994597c13d831ec70000646b175474e89094c44da98b954eedeac495271d0f000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9992955487024841,
+      "quoted_net_after_budget_wei": -551579164975159,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 260693,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        3000,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8dac17f958d2ee523a2206206994597c13d831ec70001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9992773438973963,
+      "quoted_net_after_budget_wei": -551761213026037,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 270012,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4dac17f958d2ee523a2206206994597c13d831ec7000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9992117124287436,
+      "quoted_net_after_budget_wei": -552417527712564,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 172856,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        100,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064dac17f958d2ee523a2206206994597c13d831ec7000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9991368353115745,
+      "quoted_net_after_budget_wei": -553166298884255,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269954,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        100,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064dac17f958d2ee523a2206206994597c13d831ec7000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9991214550993851,
+      "quoted_net_after_budget_wei": -553320101006149,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269103,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064dac17f958d2ee523a2206206994597c13d831ec7000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9991151113417751,
+      "quoted_net_after_budget_wei": -553383538582249,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 170980,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        100,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f46b175474e89094c44da98b954eedeac495271d0f000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9990370737807804,
+      "quoted_net_after_budget_wei": -554163914192196,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 257282,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        100,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4dac17f958d2ee523a2206206994597c13d831ec7000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9990355051777282,
+      "quoted_net_after_budget_wei": -554179600222718,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 270834,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        500,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f46b175474e89094c44da98b954eedeac495271d0f0001f4dac17f958d2ee523a2206206994597c13d831ec7000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9990271348860406,
+      "quoted_net_after_budget_wei": -554263303139594,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 252450,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        100,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f46b175474e89094c44da98b954eedeac495271d0f000064dac17f958d2ee523a2206206994597c13d831ec7000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9990222522011934,
+      "quoted_net_after_budget_wei": -554312129988066,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 252505,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9990194571618859,
+      "quoted_net_after_budget_wei": -554340080381141,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 177501,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        100,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f46b175474e89094c44da98b954eedeac495271d0f000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9990171746276126,
+      "quoted_net_after_budget_wei": -554362905723874,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 257064,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        100,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4dac17f958d2ee523a2206206994597c13d831ec7000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9990156054283087,
+      "quoted_net_after_budget_wei": -554378597716913,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 270616,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        100,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064dac17f958d2ee523a2206206994597c13d831ec7000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9989956686947903,
+      "quoted_net_after_budget_wei": -554577965052097,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 270004,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        500,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064dac17f958d2ee523a2206206994597c13d831ec70001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9989741486660299,
+      "quoted_net_after_budget_wei": -554793165339701,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269905,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        500,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064dac17f958d2ee523a2206206994597c13d831ec70001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9989542255939952,
+      "quoted_net_after_budget_wei": -554992396060048,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269687,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        500,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4dac17f958d2ee523a2206206994597c13d831ec7000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9989402048819503,
+      "quoted_net_after_budget_wei": -555132603180497,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269129,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        100,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4dac17f958d2ee523a2206206994597c13d831ec70000646b175474e89094c44da98b954eedeac495271d0f0001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9989310350904653,
+      "quoted_net_after_budget_wei": -555224301095347,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 260344,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        500,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f46b175474e89094c44da98b954eedeac495271d0f0001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9989030185506965,
+      "quoted_net_after_budget_wei": -555504466493035,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 257262,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        500,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f46b175474e89094c44da98b954eedeac495271d0f0001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9988830684409384,
+      "quoted_net_after_budget_wei": -555703967590616,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 257044,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        500,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f46b175474e89094c44da98b954eedeac495271d0f0001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9988384257209892,
+      "quoted_net_after_budget_wei": -556150394790108,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 264196,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        3000,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8dac17f958d2ee523a2206206994597c13d831ec7000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9988360464236592,
+      "quoted_net_after_budget_wei": -556174187763408,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269050,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        500,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4dac17f958d2ee523a2206206994597c13d831ec7000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9988144668342434,
+      "quoted_net_after_budget_wei": -556389983657566,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 270030,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        500,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f46b175474e89094c44da98b954eedeac495271d0f0001f4dac17f958d2ee523a2206206994597c13d831ec70001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9988143599318363,
+      "quoted_net_after_budget_wei": -556391052681637,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 252481,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        100,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f46b175474e89094c44da98b954eedeac495271d0f000064dac17f958d2ee523a2206206994597c13d831ec70001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9988094762619285,
+      "quoted_net_after_budget_wei": -556439889380715,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 252536,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        100,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064dac17f958d2ee523a2206206994597c13d831ec70001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9987829476846513,
+      "quoted_net_after_budget_wei": -556705175153487,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 270035,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f46b175474e89094c44da98b954eedeac495271d0f000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9987485078416380,
+      "quoted_net_after_budget_wei": -557049573583620,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 168050,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        100,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4dac17f958d2ee523a2206206994597c13d831ec70000646b175474e89094c44da98b954eedeac495271d0f000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9987380354295133,
+      "quoted_net_after_budget_wei": -557154297704867,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 261638,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        100,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480000646b175474e89094c44da98b954eedeac495271d0f0001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9987240638302849,
+      "quoted_net_after_budget_wei": -557294013697151,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 264171,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        3000,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8dac17f958d2ee523a2206206994597c13d831ec7000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9987103631700629,
+      "quoted_net_after_budget_wei": -557431020299371,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269951,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        500,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064dac17f958d2ee523a2206206994597c13d831ec70001f46b175474e89094c44da98b954eedeac495271d0f0001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9986841345624235,
+      "quoted_net_after_budget_wei": -557693306375765,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 259428,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        500,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f46b175474e89094c44da98b954eedeac495271d0f000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9986454415965326,
+      "quoted_net_after_budget_wei": -558080236034674,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 265490,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        500,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4dac17f958d2ee523a2206206994597c13d831ec70001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9986017695602676,
+      "quoted_net_after_budget_wei": -558516956397324,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 270061,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        100,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f46b175474e89094c44da98b954eedeac495271d0f000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9985809751464720,
+      "quoted_net_after_budget_wei": -558724900535280,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 257347,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        100,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4dac17f958d2ee523a2206206994597c13d831ec7000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9985794026990458,
+      "quoted_net_after_budget_wei": -558740625009542,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 270899,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9985633758310481,
+      "quoted_net_after_budget_wei": -558900893689519,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 177566,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4dac17f958d2ee523a2206206994597c13d831ec7000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9985577065063862,
+      "quoted_net_after_budget_wei": -558957586936138,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 171925,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        100,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480000646b175474e89094c44da98b954eedeac495271d0f000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9985310988922110,
+      "quoted_net_after_budget_wei": -559223663077890,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 265465,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        500,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064dac17f958d2ee523a2206206994597c13d831ec70001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9985180167706768,
+      "quoted_net_after_budget_wei": -559354484293232,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269970,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        3000,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8dac17f958d2ee523a2206206994597c13d831ec70001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9984976448944213,
+      "quoted_net_after_budget_wei": -559558203055787,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269982,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        500,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064dac17f958d2ee523a2206206994597c13d831ec70001f46b175474e89094c44da98b954eedeac495271d0f000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9984911763234009,
+      "quoted_net_after_budget_wei": -559622888765991,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 260722,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        500,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f46b175474e89094c44da98b954eedeac495271d0f0001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9984468937640132,
+      "quoted_net_after_budget_wei": -560065714359868,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 257327,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        500,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4dac17f958d2ee523a2206206994597c13d831ec70001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9984168119353185,
+      "quoted_net_after_budget_wei": -560366532646815,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 270850,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        500,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4dac17f958d2ee523a2206206994597c13d831ec70001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9983969184256933,
+      "quoted_net_after_budget_wei": -560565467743067,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 270632,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        500,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f46b175474e89094c44da98b954eedeac495271d0f0001f4dac17f958d2ee523a2206206994597c13d831ec7000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9983732542017405,
+      "quoted_net_after_budget_wei": -560802109982595,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 251519,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        100,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f46b175474e89094c44da98b954eedeac495271d0f000064dac17f958d2ee523a2206206994597c13d831ec7000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9983683604458686,
+      "quoted_net_after_budget_wei": -560851047541314,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 251574,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        100,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064dac17f958d2ee523a2206206994597c13d831ec7000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9983418374973778,
+      "quoted_net_after_budget_wei": -561116277026222,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269073,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        500,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4dac17f958d2ee523a2206206994597c13d831ec7000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9981607685301114,
+      "quoted_net_after_budget_wei": -562926966698886,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269099,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        500,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4dac17f958d2ee523a2206206994597c13d831ec70001f46b175474e89094c44da98b954eedeac495271d0f0001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9981269945756661,
+      "quoted_net_after_budget_wei": -563264706243339,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 260373,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        500,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f46b175474e89094c44da98b954eedeac495271d0f0001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9980590493910095,
+      "quoted_net_after_budget_wei": -563944158089905,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 264166,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        3000,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8dac17f958d2ee523a2206206994597c13d831ec7000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9980566704885313,
+      "quoted_net_after_budget_wei": -563967947114687,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269020,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        500,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4dac17f958d2ee523a2206206994597c13d831ec70001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9979609470305119,
+      "quoted_net_after_budget_wei": -564925181694881,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 270915,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        500,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4dac17f958d2ee523a2206206994597c13d831ec70001f46b175474e89094c44da98b954eedeac495271d0f000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9979341298181386,
+      "quoted_net_after_budget_wei": -565193353818614,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 261667,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        500,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f46b175474e89094c44da98b954eedeac495271d0f000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9978661960349615,
+      "quoted_net_after_budget_wei": -565872691650385,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 265460,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8dac17f958d2ee523a2206206994597c13d831ec7000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9946596634195949,
+      "quoted_net_after_budget_wei": -597938017804051,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 171919,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        100,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8dac17f958d2ee523a2206206994597c13d831ec7000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9944842034177921,
+      "quoted_net_after_budget_wei": -599692617822079,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269897,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        100,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8dac17f958d2ee523a2206206994597c13d831ec7000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9944643842558487,
+      "quoted_net_after_budget_wei": -599890809441513,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269679,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9944626652912306,
+      "quoted_net_after_budget_wei": -599907999087694,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 177525,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8dac17f958d2ee523a2206206994597c13d831ec70001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9944477560998034,
+      "quoted_net_after_budget_wei": -600057091001966,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 171950,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9944428379422662,
+      "quoted_net_after_budget_wei": -600106272577338,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 177307,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        100,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064dac17f958d2ee523a2206206994597c13d831ec7000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9944390986505117,
+      "quoted_net_after_budget_wei": -600143665494883,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 270028,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        100,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8dac17f958d2ee523a2206206994597c13d831ec70000646b175474e89094c44da98b954eedeac495271d0f0001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9943803288779500,
+      "quoted_net_after_budget_wei": -600731363220500,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 259407,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        100,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb86b175474e89094c44da98b954eedeac495271d0f000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9942883693594703,
+      "quoted_net_after_budget_wei": -601650958405297,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 257294,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        500,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb86b175474e89094c44da98b954eedeac495271d0f0001f4dac17f958d2ee523a2206206994597c13d831ec7000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9942785728282969,
+      "quoted_net_after_budget_wei": -601748923717031,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 252462,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        100,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb86b175474e89094c44da98b954eedeac495271d0f000064dac17f958d2ee523a2206206994597c13d831ec7000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9942736901427422,
+      "quoted_net_after_budget_wei": -601797750572578,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 252517,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        100,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb86b175474e89094c44da98b954eedeac495271d0f000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9942685361113692,
+      "quoted_net_after_budget_wei": -601849290886308,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 257076,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        500,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4dac17f958d2ee523a2206206994597c13d831ec7000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9942586804056621,
+      "quoted_net_after_budget_wei": -601947847943379,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 270054,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        100,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064dac17f958d2ee523a2206206994597c13d831ec70001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9942272071538071,
+      "quoted_net_after_budget_wei": -602262580461929,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 270059,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb86b175474e89094c44da98b954eedeac495271d0f0001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9941933907132922,
+      "quoted_net_after_budget_wei": -602600744867078,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 166768,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        100,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8dac17f958d2ee523a2206206994597c13d831ec70000646b175474e89094c44da98b954eedeac495271d0f000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9941880931773232,
+      "quoted_net_after_budget_wei": -602653720226768,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 260701,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        100,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480000646b175474e89094c44da98b954eedeac495271d0f0001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9941687517603301,
+      "quoted_net_after_budget_wei": -602847134396699,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 264195,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        3000,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8dac17f958d2ee523a2206206994597c13d831ec7000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9941549986874908,
+      "quoted_net_after_budget_wei": -602984665125092,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269975,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        500,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb86b175474e89094c44da98b954eedeac495271d0f0001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9941549174380179,
+      "quoted_net_after_budget_wei": -602985477619821,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 257274,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        500,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb86b175474e89094c44da98b954eedeac495271d0f0001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9941350938163031,
+      "quoted_net_after_budget_wei": -603183713836969,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 257056,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        3000,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064dac17f958d2ee523a2206206994597c13d831ec7000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9940783575427513,
+      "quoted_net_after_budget_wei": -603751076572487,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269927,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        500,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb86b175474e89094c44da98b954eedeac495271d0f0001f4dac17f958d2ee523a2206206994597c13d831ec70001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9940667695525385,
+      "quoted_net_after_budget_wei": -603866956474615,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 252493,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        100,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb86b175474e89094c44da98b954eedeac495271d0f000064dac17f958d2ee523a2206206994597c13d831ec70001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9940618858826008,
+      "quoted_net_after_budget_wei": -603915793173992,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 252548,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        3000,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064dac17f958d2ee523a2206206994597c13d831ec7000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9940585048192654,
+      "quoted_net_after_budget_wei": -603949603807346,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269709,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        500,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4dac17f958d2ee523a2206206994597c13d831ec70001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9940468731194589,
+      "quoted_net_after_budget_wei": -604065920805411,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 270085,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        100,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8dac17f958d2ee523a2206206994597c13d831ec7000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9940301308552730,
+      "quoted_net_after_budget_wei": -604233343447270,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269962,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        100,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480000646b175474e89094c44da98b954eedeac495271d0f000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9939765516043670,
+      "quoted_net_after_budget_wei": -604769135956330,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 265489,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        3000,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8dac17f958d2ee523a2206206994597c13d831ec70001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9939432307907724,
+      "quoted_net_after_budget_wei": -605102344092276,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 270006,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        500,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8dac17f958d2ee523a2206206994597c13d831ec70001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9938682853951293,
+      "quoted_net_after_budget_wei": -605851798048707,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269913,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        500,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8dac17f958d2ee523a2206206994597c13d831ec70001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9938484735271333,
+      "quoted_net_after_budget_wei": -606049916728667,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269695,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        100,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb86b175474e89094c44da98b954eedeac495271d0f000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9938344216291456,
+      "quoted_net_after_budget_wei": -606190435708544,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 257359,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        100,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064dac17f958d2ee523a2206206994597c13d831ec7000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9937881070298577,
+      "quoted_net_after_budget_wei": -606653581701423,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269097,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        500,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb86b175474e89094c44da98b954eedeac495271d0f0001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9937010055126865,
+      "quoted_net_after_budget_wei": -607524596873135,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 257339,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        500,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb86b175474e89094c44da98b954eedeac495271d0f0001f4dac17f958d2ee523a2206206994597c13d831ec7000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9936277005871315,
+      "quoted_net_after_budget_wei": -608257646128685,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 251531,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        3000,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064dac17f958d2ee523a2206206994597c13d831ec7000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9936244394186505,
+      "quoted_net_after_budget_wei": -608290257813495,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269992,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        100,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb86b175474e89094c44da98b954eedeac495271d0f000064dac17f958d2ee523a2206206994597c13d831ec7000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9936228672479909,
+      "quoted_net_after_budget_wei": -608305979520091,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 251586,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        500,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4dac17f958d2ee523a2206206994597c13d831ec7000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9936078234799155,
+      "quoted_net_after_budget_wei": -608456417200845,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269123,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        500,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8dac17f958d2ee523a2206206994597c13d831ec70001f46b175474e89094c44da98b954eedeac495271d0f0001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9935799388686299,
+      "quoted_net_after_budget_wei": -608735263313701,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 259436,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        3000,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4dac17f958d2ee523a2206206994597c13d831ec7000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9935237357009327,
+      "quoted_net_after_budget_wei": -609297294990673,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 270872,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        500,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f46b175474e89094c44da98b954eedeac495271d0f0001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9935067577186359,
+      "quoted_net_after_budget_wei": -609467074813641,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 264190,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        3000,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8dac17f958d2ee523a2206206994597c13d831ec7000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9935042087720850,
+      "quoted_net_after_budget_wei": -609492564279150,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269044,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        3000,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4dac17f958d2ee523a2206206994597c13d831ec7000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9935039135711004,
+      "quoted_net_after_budget_wei": -609495516288996,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 270654,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        500,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8dac17f958d2ee523a2206206994597c13d831ec70001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9934145176868875,
+      "quoted_net_after_budget_wei": -610389475131125,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269978,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        500,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8dac17f958d2ee523a2206206994597c13d831ec70001f46b175474e89094c44da98b954eedeac495271d0f000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9933878376444246,
+      "quoted_net_after_budget_wei": -610656275555754,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 260730,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        3000,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb86b175474e89094c44da98b954eedeac495271d0f0001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9933853256070955,
+      "quoted_net_after_budget_wei": -610681395929045,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 303030,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        500,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f46b175474e89094c44da98b954eedeac495271d0f000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9933146687914889,
+      "quoted_net_after_budget_wei": -611387964085111,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 265484,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        3000,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb86b175474e89094c44da98b954eedeac495271d0f000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9931932570855010,
+      "quoted_net_after_budget_wei": -612602081144990,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 304324,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        3000,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4dac17f958d2ee523a2206206994597c13d831ec7000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9930700912211700,
+      "quoted_net_after_budget_wei": -613833739788300,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 270937,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        3000,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb86b175474e89094c44da98b954eedeac495271d0f0001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9926119568610291,
+      "quoted_net_after_budget_wei": -618415083389709,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 303000,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        3000,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb86b175474e89094c44da98b954eedeac495271d0f000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9924200183145863,
+      "quoted_net_after_budget_wei": -620334468854137,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 304294,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        3000,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8dac17f958d2ee523a2206206994597c13d831ec7000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9889975315806326,
+      "quoted_net_after_budget_wei": -654559336193674,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269935,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        3000,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8dac17f958d2ee523a2206206994597c13d831ec7000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9889777995716220,
+      "quoted_net_after_budget_wei": -654756656283780,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269717,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        3000,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8dac17f958d2ee523a2206206994597c13d831ec7000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9885459785276338,
+      "quoted_net_after_budget_wei": -659074866723662,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 270000,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        3000,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb86b175474e89094c44da98b954eedeac495271d0f0001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9880944836816210,
+      "quoted_net_after_budget_wei": -663589815183790,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 303044,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        3000,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb86b175474e89094c44da98b954eedeac495271d0f000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9879033049669060,
+      "quoted_net_after_budget_wei": -665501602330940,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 304338,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        3000,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064dac17f958d2ee523a2206206994597c13d831ec7000bb86b175474e89094c44da98b954eedeac495271d0f0001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9704615373130426,
+      "quoted_net_after_budget_wei": -839919278869574,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 268039,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        3000,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064dac17f958d2ee523a2206206994597c13d831ec7000bb86b175474e89094c44da98b954eedeac495271d0f000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9702733343805982,
+      "quoted_net_after_budget_wei": -841801308194018,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269333,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        3000,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4dac17f958d2ee523a2206206994597c13d831ec7000bb86b175474e89094c44da98b954eedeac495271d0f0001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9699353322364744,
+      "quoted_net_after_budget_wei": -845181329635256,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 268994,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        3000,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4dac17f958d2ee523a2206206994597c13d831ec7000bb86b175474e89094c44da98b954eedeac495271d0f000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9697472183511808,
+      "quoted_net_after_budget_wei": -847062468488192,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 270288,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        3000,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f46b175474e89094c44da98b954eedeac495271d0f000bb8dac17f958d2ee523a2206206994597c13d831ec7000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9663574359718443,
+      "quoted_net_after_budget_wei": -880960292281557,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 268555,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        3000,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f46b175474e89094c44da98b954eedeac495271d0f000bb8dac17f958d2ee523a2206206994597c13d831ec70001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9661511690562371,
+      "quoted_net_after_budget_wei": -883022961437629,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 268586,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        3000,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f46b175474e89094c44da98b954eedeac495271d0f000bb8dac17f958d2ee523a2206206994597c13d831ec7000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9657244710925736,
+      "quoted_net_after_budget_wei": -887289941074264,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 267624,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        3000,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8dac17f958d2ee523a2206206994597c13d831ec7000bb86b175474e89094c44da98b954eedeac495271d0f0001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9656402063045254,
+      "quoted_net_after_budget_wei": -888132588954746,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 268063,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        3000,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8dac17f958d2ee523a2206206994597c13d831ec7000bb86b175474e89094c44da98b954eedeac495271d0f000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9654528197901998,
+      "quoted_net_after_budget_wei": -890006454098002,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 269357,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        3000,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb86b175474e89094c44da98b954eedeac495271d0f000bb8dac17f958d2ee523a2206206994597c13d831ec7000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9618922460638615,
+      "quoted_net_after_budget_wei": -925612191361385,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 268543,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        3000,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f46b175474e89094c44da98b954eedeac495271d0f000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9617711675024239,
+      "quoted_net_after_budget_wei": -926822976975761,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 303273,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        3000,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f46b175474e89094c44da98b954eedeac495271d0f000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9617520101747794,
+      "quoted_net_after_budget_wei": -927014550252206,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 303055,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        3000,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb86b175474e89094c44da98b954eedeac495271d0f000bb8dac17f958d2ee523a2206206994597c13d831ec70001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9616868313451513,
+      "quoted_net_after_budget_wei": -927666338548487,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 268574,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        3000,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f46b175474e89094c44da98b954eedeac495271d0f000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9613320540513431,
+      "quoted_net_after_budget_wei": -931214111486569,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 303338,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        3000,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb86b175474e89094c44da98b954eedeac495271d0f000bb8dac17f958d2ee523a2206206994597c13d831ec7000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9612620906842942,
+      "quoted_net_after_budget_wei": -931913745157058,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 267612,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        3000,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb86b175474e89094c44da98b954eedeac495271d0f000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9573849309880136,
+      "quoted_net_after_budget_wei": -970685342119864,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 303287,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        3000,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb86b175474e89094c44da98b954eedeac495271d0f000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9573658565942728,
+      "quoted_net_after_budget_wei": -970876086057272,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 303069,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        3000,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb86b175474e89094c44da98b954eedeac495271d0f000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 9569478286523388,
+      "quoted_net_after_budget_wei": -975056365476612,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 303352,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f46b175474e89094c44da98b954eedeac495271d0f000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 867100551179306,
+      "quoted_net_after_budget_wei": -9677434100820694,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 23733655,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb86b175474e89094c44da98b954eedeac495271d0f000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 867100551179306,
+      "quoted_net_after_budget_wei": -9677434100820694,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 23733667,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        100,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480000646b175474e89094c44da98b954eedeac495271d0f000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 867100551179306,
+      "quoted_net_after_budget_wei": -9677434100820694,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 23831100,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        500,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f46b175474e89094c44da98b954eedeac495271d0f000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 867100551179306,
+      "quoted_net_after_budget_wei": -9677434100820694,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 23831095,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        3000,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb86b175474e89094c44da98b954eedeac495271d0f000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 867100551179306,
+      "quoted_net_after_budget_wei": -9677434100820694,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 23869929,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        100,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480000646b175474e89094c44da98b954eedeac495271d0f000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 867100551179306,
+      "quoted_net_after_budget_wei": -9677434100820694,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 23831070,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        500,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f46b175474e89094c44da98b954eedeac495271d0f000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 867100551179306,
+      "quoted_net_after_budget_wei": -9677434100820694,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 23831065,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        3000,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb86b175474e89094c44da98b954eedeac495271d0f000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 867100551179306,
+      "quoted_net_after_budget_wei": -9677434100820694,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 23869899,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        100,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480000646b175474e89094c44da98b954eedeac495271d0f000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 867100551179306,
+      "quoted_net_after_budget_wei": -9677434100820694,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 23831094,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        500,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f46b175474e89094c44da98b954eedeac495271d0f000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 867100551179306,
+      "quoted_net_after_budget_wei": -9677434100820694,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 23831089,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDC",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        3000,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb86b175474e89094c44da98b954eedeac495271d0f000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 867100551179306,
+      "quoted_net_after_budget_wei": -9677434100820694,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 23869943,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        100,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064dac17f958d2ee523a2206206994597c13d831ec70000646b175474e89094c44da98b954eedeac495271d0f000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 867100551179306,
+      "quoted_net_after_budget_wei": -9677434100820694,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 23826298,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        500,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064dac17f958d2ee523a2206206994597c13d831ec70001f46b175474e89094c44da98b954eedeac495271d0f000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 867100551179306,
+      "quoted_net_after_budget_wei": -9677434100820694,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 23826327,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        3000,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000064dac17f958d2ee523a2206206994597c13d831ec7000bb86b175474e89094c44da98b954eedeac495271d0f000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 867100551179306,
+      "quoted_net_after_budget_wei": -9677434100820694,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 23834938,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        100,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4dac17f958d2ee523a2206206994597c13d831ec70000646b175474e89094c44da98b954eedeac495271d0f000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 867100551179306,
+      "quoted_net_after_budget_wei": -9677434100820694,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 23827243,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        500,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4dac17f958d2ee523a2206206994597c13d831ec70001f46b175474e89094c44da98b954eedeac495271d0f000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 867100551179306,
+      "quoted_net_after_budget_wei": -9677434100820694,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 23827272,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        500,
+        3000,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4dac17f958d2ee523a2206206994597c13d831ec7000bb86b175474e89094c44da98b954eedeac495271d0f000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 867100551179306,
+      "quoted_net_after_budget_wei": -9677434100820694,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 23835893,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        100,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8dac17f958d2ee523a2206206994597c13d831ec70000646b175474e89094c44da98b954eedeac495271d0f000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 867100551179306,
+      "quoted_net_after_budget_wei": -9677434100820694,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 23826306,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        500,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8dac17f958d2ee523a2206206994597c13d831ec70001f46b175474e89094c44da98b954eedeac495271d0f000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 867100551179306,
+      "quoted_net_after_budget_wei": -9677434100820694,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 23826335,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "USDT",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        3000,
+        3000,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2000bb8dac17f958d2ee523a2206206994597c13d831ec7000bb86b175474e89094c44da98b954eedeac495271d0f000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 867100551179306,
+      "quoted_net_after_budget_wei": -9677434100820694,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 23834962,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        500,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20000646b175474e89094c44da98b954eedeac495271d0f0001f4dac17f958d2ee523a2206206994597c13d831ec7000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 507287448045323,
+      "quoted_net_after_budget_wei": -10037247203954677,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 28500382,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        100,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20000646b175474e89094c44da98b954eedeac495271d0f000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 507285203465140,
+      "quoted_net_after_budget_wei": -10037249448534860,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 28506168,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        100,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20000646b175474e89094c44da98b954eedeac495271d0f000064dac17f958d2ee523a2206206994597c13d831ec7000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 507285036773156,
+      "quoted_net_after_budget_wei": -10037249615226844,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 28500437,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        100,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20000646b175474e89094c44da98b954eedeac495271d0f000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 507275374867585,
+      "quoted_net_after_budget_wei": -10037259277132415,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 28505950,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20000646b175474e89094c44da98b954eedeac495271d0f0001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 507251616027512,
+      "quoted_net_after_budget_wei": -10037283035972488,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 28407903,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        500,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20000646b175474e89094c44da98b954eedeac495271d0f0001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 507217029539303,
+      "quoted_net_after_budget_wei": -10037317622460697,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 28506148,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        500,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20000646b175474e89094c44da98b954eedeac495271d0f0001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 507207175010321,
+      "quoted_net_after_budget_wei": -10037327476989679,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 28505930,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        500,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20000646b175474e89094c44da98b954eedeac495271d0f0001f4dac17f958d2ee523a2206206994597c13d831ec70001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 507172771460127,
+      "quoted_net_after_budget_wei": -10037361880539873,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 28501367,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        100,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20000646b175474e89094c44da98b954eedeac495271d0f000064dac17f958d2ee523a2206206994597c13d831ec70001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 507170359768334,
+      "quoted_net_after_budget_wei": -10037364292231666,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 28501422,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20000646b175474e89094c44da98b954eedeac495271d0f000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 507141360661327,
+      "quoted_net_after_budget_wei": -10037393291338673,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 28408255,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        100,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20000646b175474e89094c44da98b954eedeac495271d0f000064a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 507053986900388,
+      "quoted_net_after_budget_wei": -10037480665099612,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 28506233,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        500,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20000646b175474e89094c44da98b954eedeac495271d0f0001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 506985645893688,
+      "quoted_net_after_budget_wei": -10037549006106312,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 28506213,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        500,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20000646b175474e89094c44da98b954eedeac495271d0f0001f4dac17f958d2ee523a2206206994597c13d831ec7000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 506948571120591,
+      "quoted_net_after_budget_wei": -10037586080879409,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 28500405,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        100,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20000646b175474e89094c44da98b954eedeac495271d0f000064dac17f958d2ee523a2206206994597c13d831ec7000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 506946154450230,
+      "quoted_net_after_budget_wei": -10037588497549770,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 28500460,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        3000,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20000646b175474e89094c44da98b954eedeac495271d0f000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 504948587405157,
+      "quoted_net_after_budget_wei": -10039586064594843,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 28514808,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        3000,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20000646b175474e89094c44da98b954eedeac495271d0f000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 504938473563635,
+      "quoted_net_after_budget_wei": -10039596178436365,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 28514590,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDC",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        3000,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20000646b175474e89094c44da98b954eedeac495271d0f000bb8a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 504717692131427,
+      "quoted_net_after_budget_wei": -10039816959868573,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 28514873,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        3000,
+        100
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20000646b175474e89094c44da98b954eedeac495271d0f000bb8dac17f958d2ee523a2206206994597c13d831ec7000064c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 504105171587373,
+      "quoted_net_after_budget_wei": -10040429480412627,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 28508728,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        3000,
+        500
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20000646b175474e89094c44da98b954eedeac495271d0f000bb8dac17f958d2ee523a2206206994597c13d831ec70001f4c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 503990544138425,
+      "quoted_net_after_budget_wei": -10040544107861575,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 28509713,
+      "wallet_budget_covers": true
+    },
+    {
+      "route": [
+        "WETH",
+        "DAI",
+        "USDT",
+        "WETH"
+      ],
+      "fees": [
+        100,
+        3000,
+        3000
+      ],
+      "amount_in_wei": 10000000000000000,
+      "path": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20000646b175474e89094c44da98b954eedeac495271d0f000bb8dac17f958d2ee523a2206206994597c13d831ec7000bb8c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount_out_wei": 503768232925159,
+      "quoted_net_after_budget_wei": -10040766419074841,
+      "minimum_output_wei": 10644534652000000,
+      "passes_profit_floor": false,
+      "quote_gas": 28508751,
+      "wallet_budget_covers": true
+    }
+  ],
+  "errors": []
+}

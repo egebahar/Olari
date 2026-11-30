@@ -1,0 +1,228 @@
+[
+  {
+    "block": 26512386,
+    "routes": [
+      {
+        "asset": "USDC",
+        "buy": "Uniswap V2",
+        "sell": "SushiSwap V2",
+        "near_optimal_size_wei": 0,
+        "tested_gain_wei": 0,
+        "gross_upper_bound_wei": 0,
+        "net_upper_bound_at_budget_wei": -544007478000000
+      },
+      {
+        "asset": "USDC",
+        "buy": "SushiSwap V2",
+        "sell": "Uniswap V2",
+        "near_optimal_size_wei": 0,
+        "tested_gain_wei": 0,
+        "gross_upper_bound_wei": 0,
+        "net_upper_bound_at_budget_wei": -544007478000000
+      },
+      {
+        "asset": "USDT",
+        "buy": "Uniswap V2",
+        "sell": "SushiSwap V2",
+        "near_optimal_size_wei": 0,
+        "tested_gain_wei": 0,
+        "gross_upper_bound_wei": 0,
+        "net_upper_bound_at_budget_wei": -544007478000000
+      },
+      {
+        "asset": "USDT",
+        "buy": "SushiSwap V2",
+        "sell": "Uniswap V2",
+        "near_optimal_size_wei": 0,
+        "tested_gain_wei": 0,
+        "gross_upper_bound_wei": 0,
+        "net_upper_bound_at_budget_wei": -544007478000000
+      },
+      {
+        "asset": "DAI",
+        "buy": "Uniswap V2",
+        "sell": "SushiSwap V2",
+        "near_optimal_size_wei": 0,
+        "tested_gain_wei": 0,
+        "gross_upper_bound_wei": 0,
+        "net_upper_bound_at_budget_wei": -544007478000000
+      },
+      {
+        "asset": "DAI",
+        "buy": "SushiSwap V2",
+        "sell": "Uniswap V2",
+        "near_optimal_size_wei": 0,
+        "tested_gain_wei": 0,
+        "gross_upper_bound_wei": 0,
+        "net_upper_bound_at_budget_wei": -544007478000000
+      },
+      {
+        "asset": "WBTC",
+        "buy": "Uniswap V2",
+        "sell": "SushiSwap V2",
+        "near_optimal_size_wei": 0,
+        "tested_gain_wei": 0,
+        "gross_upper_bound_wei": 0,
+        "net_upper_bound_at_budget_wei": -544007478000000
+      },
+      {
+        "asset": "WBTC",
+        "buy": "SushiSwap V2",
+        "sell": "Uniswap V2",
+        "near_optimal_size_wei": 0,
+        "tested_gain_wei": 0,
+        "gross_upper_bound_wei": 0,
+        "net_upper_bound_at_budget_wei": -544007478000000
+      },
+      {
+        "asset": "LINK",
+        "buy": "Uniswap V2",
+        "sell": "SushiSwap V2",
+        "near_optimal_size_wei": 0,
+        "tested_gain_wei": 0,
+        "gross_upper_bound_wei": 0,
+        "net_upper_bound_at_budget_wei": -544007478000000
+      },
+      {
+        "asset": "LINK",
+        "buy": "SushiSwap V2",
+        "sell": "Uniswap V2",
+        "near_optimal_size_wei": 0,
+        "tested_gain_wei": 0,
+        "gross_upper_bound_wei": 0,
+        "net_upper_bound_at_budget_wei": -544007478000000
+      },
+      {
+        "asset": "UNI",
+        "buy": "Uniswap V2",
+        "sell": "SushiSwap V2",
+        "near_optimal_size_wei": 0,
+        "tested_gain_wei": 0,
+        "gross_upper_bound_wei": 0,
+        "net_upper_bound_at_budget_wei": -544007478000000
+      },
+      {
+        "asset": "UNI",
+        "buy": "SushiSwap V2",
+        "sell": "Uniswap V2",
+        "near_optimal_size_wei": 0,
+        "tested_gain_wei": 0,
+        "gross_upper_bound_wei": 0,
+        "net_upper_bound_at_budget_wei": -544007478000000
+      }
+    ]
+  },
+  {
+    "block": 26512388,
+    "routes": [
+      {
+        "asset": "USDC",
+        "buy": "Uniswap V2",
+        "sell": "SushiSwap V2",
+        "near_optimal_size_wei": 0,
+        "tested_gain_wei": 0,
+        "gross_upper_bound_wei": 0,
+        "net_upper_bound_at_budget_wei": -545765545000000
+      },
+      {
+        "asset": "USDC",
+        "buy": "SushiSwap V2",
+        "sell": "Uniswap V2",
+        "near_optimal_size_wei": 0,
+        "tested_gain_wei": 0,
+        "gross_upper_bound_wei": 0,
+        "net_upper_bound_at_budget_wei": -545765545000000
+      },
+      {
+        "asset": "USDT",
+        "buy": "Uniswap V2",
+        "sell": "SushiSwap V2",
+        "near_optimal_size_wei": 0,
+        "tested_gain_wei": 0,
+        "gross_upper_bound_wei": 0,
+        "net_upper_bound_at_budget_wei": -545765545000000
+      },
+      {
+        "asset": "USDT",
+        "buy": "SushiSwap V2",
+        "sell": "Uniswap V2",
+        "near_optimal_size_wei": 0,
+        "tested_gain_wei": 0,
+        "gross_upper_bound_wei": 0,
+        "net_upper_bound_at_budget_wei": -545765545000000
+      },
+      {
+        "asset": "DAI",
+        "buy": "Uniswap V2",
+        "sell": "SushiSwap V2",
+        "near_optimal_size_wei": 0,
+        "tested_gain_wei": 0,
+        "gross_upper_bound_wei": 0,
+        "net_upper_bound_at_budget_wei": -545765545000000
+      },
+      {
+        "asset": "DAI",
+        "buy": "SushiSwap V2",
+        "sell": "Uniswap V2",
+        "near_optimal_size_wei": 0,
+        "tested_gain_wei": 0,
+        "gross_upper_bound_wei": 0,
+        "net_upper_bound_at_budget_wei": -545765545000000
+      },
+      {
+        "asset": "WBTC",
+        "buy": "Uniswap V2",
+        "sell": "SushiSwap V2",
+        "near_optimal_size_wei": 0,
+        "tested_gain_wei": 0,
+        "gross_upper_bound_wei": 0,
+        "net_upper_bound_at_budget_wei": -545765545000000
+      },
+      {
+        "asset": "WBTC",
+        "buy": "SushiSwap V2",
+        "sell": "Uniswap V2",
+        "near_optimal_size_wei": 0,
+        "tested_gain_wei": 0,
+        "gross_upper_bound_wei": 0,
+        "net_upper_bound_at_budget_wei": -545765545000000
+      },
+      {
+        "asset": "LINK",
+        "buy": "Uniswap V2",
+        "sell": "SushiSwap V2",
+        "near_optimal_size_wei": 0,
+        "tested_gain_wei": 0,
+        "gross_upper_bound_wei": 0,
+        "net_upper_bound_at_budget_wei": -545765545000000
+      },
+      {
+        "asset": "LINK",
+        "buy": "SushiSwap V2",
+        "sell": "Uniswap V2",
+        "near_optimal_size_wei": 0,
+        "tested_gain_wei": 0,
+        "gross_upper_bound_wei": 0,
+        "net_upper_bound_at_budget_wei": -545765545000000
+      },
+      {
+        "asset": "UNI",
+        "buy": "Uniswap V2",
+        "sell": "SushiSwap V2",
+        "near_optimal_size_wei": 0,
+        "tested_gain_wei": 0,
+        "gross_upper_bound_wei": 0,
+        "net_upper_bound_at_budget_wei": -545765545000000
+      },
+      {
+        "asset": "UNI",
+        "buy": "SushiSwap V2",
+        "sell": "Uniswap V2",
+        "near_optimal_size_wei": 0,
+        "tested_gain_wei": 0,
+        "gross_upper_bound_wei": 0,
+        "net_upper_bound_at_budget_wei": -545765545000000
+      }
+    ]
+  }
+]

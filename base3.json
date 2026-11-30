@@ -1,0 +1,2043 @@
+{
+  "chain_id": 8453,
+  "block": 63313808,
+  "block_hash": "0xf57be7105f5305119099043347dcb5e526ca920e77181cd58e3de00be1c7a2e1",
+  "fresh_at_finish": false,
+  "elapsed_seconds": 1.188,
+  "gas_l2_budget_wei": 13003227900000,
+  "l1_data_budget_wei": 4301927216,
+  "assumed_unsigned_bytes": 1024,
+  "total_budget_wei": 13007529827216,
+  "target_profit_wei": 1000000000000,
+  "attempted": 108,
+  "quoted": 96,
+  "gross_positive": 0,
+  "passes": 0,
+  "best": {
+    "asset": "USDC",
+    "buy": "Aerodrome volatile",
+    "sell": "Uniswap V3",
+    "fees_v3": [
+      0,
+      100
+    ],
+    "pools": [
+      "0xcdac0d6c6c59727a65f871236188350531885c43",
+      "0xb4cb800910b228ed3d0834cf79d697127bbb00e5"
+    ],
+    "input_wei": 1000000000000000,
+    "output_wei": 997851710397538,
+    "gross_wei": -2148289602462,
+    "net_budget_wei": -15155819429678,
+    "min_output_wei": 1014007529827216,
+    "passes_profit_floor": false
+  },
+  "errors": [
+    {
+      "request": [
+        [
+          "AERO",
+          "Uniswap V3",
+          500
+        ],
+        1000000000000000
+      ],
+      "error": {
+        "code": 3,
+        "message": "execution reverted: SPL",
+        "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000353504c0000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "request": [
+        [
+          "AERO",
+          "Uniswap V3",
+          500
+        ],
+        10000000000000000
+      ],
+      "error": {
+        "code": 3,
+        "message": "execution reverted: SPL",
+        "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000353504c0000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "request": [
+        [
+          "AERO",
+          "Uniswap V3",
+          500
+        ],
+        100000000000000000
+      ],
+      "error": {
+        "code": 3,
+        "message": "execution reverted: SPL",
+        "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000353504c0000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "request": [
+        [
+          "AERO",
+          "Uniswap V3",
+          500
+        ],
+        1000000000000000000
+      ],
+      "error": {
+        "code": 3,
+        "message": "execution reverted: SPL",
+        "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000353504c0000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "request": [
+        [
+          "AERO",
+          "Uniswap V3",
+          500
+        ],
+        5000000000000000000
+      ],
+      "error": {
+        "code": 3,
+        "message": "execution reverted: SPL",
+        "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000353504c0000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "request": [
+        [
+          "AERO",
+          "Uniswap V3",
+          500
+        ],
+        10000000000000000000
+      ],
+      "error": {
+        "code": 3,
+        "message": "execution reverted: SPL",
+        "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000353504c0000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "request": [
+        [
+          "AERO",
+          "Uniswap V3",
+          500
+        ],
+        4274314303923880978
+      ],
+      "error": {
+        "code": 3,
+        "message": "execution reverted: Unexpected error",
+        "data": "0x08c379a000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000010556e6578706563746564206572726f7200000000000000000000000000000000"
+      }
+    },
+    {
+      "request": [
+        [
+          "AERO",
+          "Uniswap V3",
+          500
+        ],
+        42740625760399968937
+      ],
+      "error": {
+        "code": 3,
+        "message": "execution reverted: Unexpected error",
+        "data": "0x08c379a000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000010556e6578706563746564206572726f7200000000000000000000000000000000"
+      }
+    },
+    {
+      "request": [
+        [
+          "AERO",
+          "Uniswap V3",
+          500
+        ],
+        427154692699692724793
+      ],
+      "error": {
+        "code": 3,
+        "message": "execution reverted: Unexpected error",
+        "data": "0x08c379a000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000010556e6578706563746564206572726f7200000000000000000000000000000000"
+      }
+    },
+    {
+      "request": [
+        [
+          "AERO",
+          "Uniswap V3",
+          500
+        ],
+        4246552357580514010436
+      ],
+      "error": {
+        "code": 3,
+        "message": "execution reverted: Unexpected error",
+        "data": "0x08c379a000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000010556e6578706563746564206572726f7200000000000000000000000000000000"
+      }
+    },
+    {
+      "request": [
+        [
+          "AERO",
+          "Uniswap V3",
+          500
+        ],
+        20694573261444089507105
+      ],
+      "error": {
+        "code": 3,
+        "message": "execution reverted: Unexpected error",
+        "data": "0x08c379a000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000010556e6578706563746564206572726f7200000000000000000000000000000000"
+      }
+    },
+    {
+      "request": [
+        [
+          "AERO",
+          "Uniswap V3",
+          500
+        ],
+        40118052141588270743933
+      ],
+      "error": {
+        "code": 3,
+        "message": "execution reverted: Unexpected error",
+        "data": "0x08c379a000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000010556e6578706563746564206572726f7200000000000000000000000000000000"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "asset": "USDC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        100
+      ],
+      "pools": [
+        "0xcdac0d6c6c59727a65f871236188350531885c43",
+        "0xb4cb800910b228ed3d0834cf79d697127bbb00e5"
+      ],
+      "input_wei": 1000000000000000,
+      "output_wei": 997851710397538,
+      "gross_wei": -2148289602462,
+      "net_budget_wei": -15155819429678,
+      "min_output_wei": 1014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        500
+      ],
+      "pools": [
+        "0xcdac0d6c6c59727a65f871236188350531885c43",
+        "0xd0b53d9277642d899df5c87a3966a349a798f224"
+      ],
+      "input_wei": 1000000000000000,
+      "output_wei": 997498712835537,
+      "gross_wei": -2501287164463,
+      "net_budget_wei": -15508816991679,
+      "min_output_wei": 1014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        100
+      ],
+      "pools": [
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319",
+        "0x4c1e404a013bf1917faf2dbf5e5cef3e9bafb5aa"
+      ],
+      "input_wei": 1000000000000000,
+      "output_wei": 997215902940572,
+      "gross_wei": -2784097059428,
+      "net_budget_wei": -15791626886644,
+      "min_output_wei": 1014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        500
+      ],
+      "pools": [
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319",
+        "0x7aea2e8a3843516afa07293a10ac8e49906dabd1"
+      ],
+      "input_wei": 1000000000000000,
+      "output_wei": 997129077031917,
+      "gross_wei": -2870922968083,
+      "net_budget_wei": -15878452795299,
+      "min_output_wei": 1014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        3000
+      ],
+      "pools": [
+        "0xcdac0d6c6c59727a65f871236188350531885c43",
+        "0x6c561b446416e1a00e8e93e221854d6ea4171372"
+      ],
+      "input_wei": 1000000000000000,
+      "output_wei": 996135430449038,
+      "gross_wei": -3864569550962,
+      "net_budget_wei": -16872099378178,
+      "min_output_wei": 1014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        100,
+        0
+      ],
+      "pools": [
+        "0xb4cb800910b228ed3d0834cf79d697127bbb00e5",
+        "0xcdac0d6c6c59727a65f871236188350531885c43"
+      ],
+      "input_wei": 1000000000000000,
+      "output_wei": 995938448345695,
+      "gross_wei": -4061551654305,
+      "net_budget_wei": -17069081481521,
+      "min_output_wei": 1014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        100,
+        0
+      ],
+      "pools": [
+        "0x4c1e404a013bf1917faf2dbf5e5cef3e9bafb5aa",
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319"
+      ],
+      "input_wei": 1000000000000000,
+      "output_wei": 995930164659297,
+      "gross_wei": -4069835340703,
+      "net_budget_wei": -17077365167919,
+      "min_output_wei": 1014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        500,
+        0
+      ],
+      "pools": [
+        "0xd0b53d9277642d899df5c87a3966a349a798f224",
+        "0xcdac0d6c6c59727a65f871236188350531885c43"
+      ],
+      "input_wei": 1000000000000000,
+      "output_wei": 995494369353083,
+      "gross_wei": -4505630646917,
+      "net_budget_wei": -17513160474133,
+      "min_output_wei": 1014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        500,
+        0
+      ],
+      "pools": [
+        "0x7aea2e8a3843516afa07293a10ac8e49906dabd1",
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319"
+      ],
+      "input_wei": 1000000000000000,
+      "output_wei": 995209548438153,
+      "gross_wei": -4790451561847,
+      "net_budget_wei": -17797981389063,
+      "min_output_wei": 1014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        3000,
+        0
+      ],
+      "pools": [
+        "0x8c7080564b5a792a33ef2fd473fba6364d5495e5",
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319"
+      ],
+      "input_wei": 1000000000000000,
+      "output_wei": 993768315874686,
+      "gross_wei": -6231684125314,
+      "net_budget_wei": -19239213952530,
+      "min_output_wei": 1014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        3000
+      ],
+      "pools": [
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319",
+        "0x8c7080564b5a792a33ef2fd473fba6364d5495e5"
+      ],
+      "input_wei": 1000000000000000,
+      "output_wei": 993735638512306,
+      "gross_wei": -6264361487694,
+      "net_budget_wei": -19271891314910,
+      "min_output_wei": 1014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "AERO",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        3000,
+        0
+      ],
+      "pools": [
+        "0x3d5d143381916280ff91407febeb52f2b60f33cf",
+        "0x7f670f78b17dec44d5ef68a48740b6f8849cc2e6"
+      ],
+      "input_wei": 1000000000000000,
+      "output_wei": 993540022684004,
+      "gross_wei": -6459977315996,
+      "net_budget_wei": -19467507143212,
+      "min_output_wei": 1014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        3000,
+        0
+      ],
+      "pools": [
+        "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+        "0xcdac0d6c6c59727a65f871236188350531885c43"
+      ],
+      "input_wei": 1000000000000000,
+      "output_wei": 991875970204256,
+      "gross_wei": -8124029795744,
+      "net_budget_wei": -21131559622960,
+      "min_output_wei": 1014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "AERO",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        3000
+      ],
+      "pools": [
+        "0x7f670f78b17dec44d5ef68a48740b6f8849cc2e6",
+        "0x3d5d143381916280ff91407febeb52f2b60f33cf"
+      ],
+      "input_wei": 1000000000000000,
+      "output_wei": 980548522663530,
+      "gross_wei": -19451477336470,
+      "net_budget_wei": -32459007163686,
+      "min_output_wei": 1014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        100
+      ],
+      "pools": [
+        "0xcdac0d6c6c59727a65f871236188350531885c43",
+        "0xb4cb800910b228ed3d0834cf79d697127bbb00e5"
+      ],
+      "input_wei": 10000000000000000,
+      "output_wei": 9978035160440805,
+      "gross_wei": -21964839559195,
+      "net_budget_wei": -34972369386411,
+      "min_output_wei": 10014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        500
+      ],
+      "pools": [
+        "0xcdac0d6c6c59727a65f871236188350531885c43",
+        "0xd0b53d9277642d899df5c87a3966a349a798f224"
+      ],
+      "input_wei": 10000000000000000,
+      "output_wei": 9974536823439134,
+      "gross_wei": -25463176560866,
+      "net_budget_wei": -38470706388082,
+      "min_output_wei": 10014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        500
+      ],
+      "pools": [
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319",
+        "0x7aea2e8a3843516afa07293a10ac8e49906dabd1"
+      ],
+      "input_wei": 10000000000000000,
+      "output_wei": 9972372884527002,
+      "gross_wei": -27627115472998,
+      "net_budget_wei": -40634645300214,
+      "min_output_wei": 10014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        100
+      ],
+      "pools": [
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319",
+        "0x4c1e404a013bf1917faf2dbf5e5cef3e9bafb5aa"
+      ],
+      "input_wei": 10000000000000000,
+      "output_wei": 9969046337860334,
+      "gross_wei": -30953662139666,
+      "net_budget_wei": -43961191966882,
+      "min_output_wei": 10014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        3000
+      ],
+      "pools": [
+        "0xcdac0d6c6c59727a65f871236188350531885c43",
+        "0x6c561b446416e1a00e8e93e221854d6ea4171372"
+      ],
+      "input_wei": 10000000000000000,
+      "output_wei": 9960910299114213,
+      "gross_wei": -39089700885787,
+      "net_budget_wei": -52097230713003,
+      "min_output_wei": 10014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        100,
+        0
+      ],
+      "pools": [
+        "0xb4cb800910b228ed3d0834cf79d697127bbb00e5",
+        "0xcdac0d6c6c59727a65f871236188350531885c43"
+      ],
+      "input_wei": 10000000000000000,
+      "output_wei": 9958892165062116,
+      "gross_wei": -41107834937884,
+      "net_budget_wei": -54115364765100,
+      "min_output_wei": 10014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        500,
+        0
+      ],
+      "pools": [
+        "0xd0b53d9277642d899df5c87a3966a349a798f224",
+        "0xcdac0d6c6c59727a65f871236188350531885c43"
+      ],
+      "input_wei": 10000000000000000,
+      "output_wei": 9954484960802062,
+      "gross_wei": -45515039197938,
+      "net_budget_wei": -58522569025154,
+      "min_output_wei": 10014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        100,
+        0
+      ],
+      "pools": [
+        "0x4c1e404a013bf1917faf2dbf5e5cef3e9bafb5aa",
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319"
+      ],
+      "input_wei": 10000000000000000,
+      "output_wei": 9950430254371298,
+      "gross_wei": -49569745628702,
+      "net_budget_wei": -62577275455918,
+      "min_output_wei": 10014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        500,
+        0
+      ],
+      "pools": [
+        "0x7aea2e8a3843516afa07293a10ac8e49906dabd1",
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319"
+      ],
+      "input_wei": 10000000000000000,
+      "output_wei": 9949350082782525,
+      "gross_wei": -50649917217475,
+      "net_budget_wei": -63657447044691,
+      "min_output_wei": 10014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        3000
+      ],
+      "pools": [
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319",
+        "0x8c7080564b5a792a33ef2fd473fba6364d5495e5"
+      ],
+      "input_wei": 10000000000000000,
+      "output_wei": 9938796614157937,
+      "gross_wei": -61203385842063,
+      "net_budget_wei": -74210915669279,
+      "min_output_wei": 10014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "AERO",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        100,
+        0
+      ],
+      "pools": [
+        "0x18ec0afa38e54850f51f03a673352ddd0fffd8ba",
+        "0x7f670f78b17dec44d5ef68a48740b6f8849cc2e6"
+      ],
+      "input_wei": 1000000000000000,
+      "output_wei": 937477203517740,
+      "gross_wei": -62522796482260,
+      "net_budget_wei": -75530326309476,
+      "min_output_wei": 1014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "AERO",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        3000,
+        0
+      ],
+      "pools": [
+        "0x3d5d143381916280ff91407febeb52f2b60f33cf",
+        "0x7f670f78b17dec44d5ef68a48740b6f8849cc2e6"
+      ],
+      "input_wei": 10000000000000000,
+      "output_wei": 9934755361757957,
+      "gross_wei": -65244638242043,
+      "net_budget_wei": -78252168069259,
+      "min_output_wei": 10014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        3000,
+        0
+      ],
+      "pools": [
+        "0x8c7080564b5a792a33ef2fd473fba6364d5495e5",
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319"
+      ],
+      "input_wei": 10000000000000000,
+      "output_wei": 9933507555716586,
+      "gross_wei": -66492444283414,
+      "net_budget_wei": -79499974110630,
+      "min_output_wei": 10014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        3000,
+        0
+      ],
+      "pools": [
+        "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+        "0xcdac0d6c6c59727a65f871236188350531885c43"
+      ],
+      "input_wei": 10000000000000000,
+      "output_wei": 9918312092878902,
+      "gross_wei": -81687907121098,
+      "net_budget_wei": -94695436948314,
+      "min_output_wei": 10014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "AERO",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        3000
+      ],
+      "pools": [
+        "0x7f670f78b17dec44d5ef68a48740b6f8849cc2e6",
+        "0x3d5d143381916280ff91407febeb52f2b60f33cf"
+      ],
+      "input_wei": 10000000000000000,
+      "output_wei": 9804851801032874,
+      "gross_wei": -195148198967126,
+      "net_budget_wei": -208155728794342,
+      "min_output_wei": 10014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        100
+      ],
+      "pools": [
+        "0xcdac0d6c6c59727a65f871236188350531885c43",
+        "0xb4cb800910b228ed3d0834cf79d697127bbb00e5"
+      ],
+      "input_wei": 100000000000000000,
+      "output_wei": 99731375273923276,
+      "gross_wei": -268624726076724,
+      "net_budget_wei": -281632255903940,
+      "min_output_wei": 100014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        500
+      ],
+      "pools": [
+        "0xcdac0d6c6c59727a65f871236188350531885c43",
+        "0xd0b53d9277642d899df5c87a3966a349a798f224"
+      ],
+      "input_wei": 100000000000000000,
+      "output_wei": 99699509599842175,
+      "gross_wei": -300490400157825,
+      "net_budget_wei": -313497929985041,
+      "min_output_wei": 100014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        3000
+      ],
+      "pools": [
+        "0xcdac0d6c6c59727a65f871236188350531885c43",
+        "0x6c561b446416e1a00e8e93e221854d6ea4171372"
+      ],
+      "input_wei": 100000000000000000,
+      "output_wei": 99563803329043439,
+      "gross_wei": -436196670956561,
+      "net_budget_wei": -449204200783777,
+      "min_output_wei": 100014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        100,
+        0
+      ],
+      "pools": [
+        "0xb4cb800910b228ed3d0834cf79d697127bbb00e5",
+        "0xcdac0d6c6c59727a65f871236188350531885c43"
+      ],
+      "input_wei": 100000000000000000,
+      "output_wei": 99540072627619049,
+      "gross_wei": -459927372380951,
+      "net_budget_wei": -472934902208167,
+      "min_output_wei": 100014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        500,
+        0
+      ],
+      "pools": [
+        "0xd0b53d9277642d899df5c87a3966a349a798f224",
+        "0xcdac0d6c6c59727a65f871236188350531885c43"
+      ],
+      "input_wei": 100000000000000000,
+      "output_wei": 99499145441588954,
+      "gross_wei": -500854558411046,
+      "net_budget_wei": -513862088238262,
+      "min_output_wei": 100014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        500
+      ],
+      "pools": [
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319",
+        "0x7aea2e8a3843516afa07293a10ac8e49906dabd1"
+      ],
+      "input_wei": 100000000000000000,
+      "output_wei": 99380634856062809,
+      "gross_wei": -619365143937191,
+      "net_budget_wei": -632372673764407,
+      "min_output_wei": 100014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "AERO",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        3000,
+        0
+      ],
+      "pools": [
+        "0x3d5d143381916280ff91407febeb52f2b60f33cf",
+        "0x7f670f78b17dec44d5ef68a48740b6f8849cc2e6"
+      ],
+      "input_wei": 100000000000000000,
+      "output_wei": 99283113120538311,
+      "gross_wei": -716886879461689,
+      "net_budget_wei": -729894409288905,
+      "min_output_wei": 100014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        500,
+        0
+      ],
+      "pools": [
+        "0x7aea2e8a3843516afa07293a10ac8e49906dabd1",
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319"
+      ],
+      "input_wei": 100000000000000000,
+      "output_wei": 99150367536541826,
+      "gross_wei": -849632463458174,
+      "net_budget_wei": -862639993285390,
+      "min_output_wei": 100014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        3000,
+        0
+      ],
+      "pools": [
+        "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+        "0xcdac0d6c6c59727a65f871236188350531885c43"
+      ],
+      "input_wei": 100000000000000000,
+      "output_wei": 99138249009958804,
+      "gross_wei": -861750990041196,
+      "net_budget_wei": -874758519868412,
+      "min_output_wei": 100014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "AERO",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        100
+      ],
+      "pools": [
+        "0x7f670f78b17dec44d5ef68a48740b6f8849cc2e6",
+        "0x18ec0afa38e54850f51f03a673352ddd0fffd8ba"
+      ],
+      "input_wei": 1000000000000000,
+      "output_wei": 87481905662104,
+      "gross_wei": -912518094337896,
+      "net_budget_wei": -925525624165112,
+      "min_output_wei": 1014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        3000
+      ],
+      "pools": [
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319",
+        "0x8c7080564b5a792a33ef2fd473fba6364d5495e5"
+      ],
+      "input_wei": 100000000000000000,
+      "output_wei": 99045394962047110,
+      "gross_wei": -954605037952890,
+      "net_budget_wei": -967612567780106,
+      "min_output_wei": 100014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        3000,
+        0
+      ],
+      "pools": [
+        "0x8c7080564b5a792a33ef2fd473fba6364d5495e5",
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319"
+      ],
+      "input_wei": 100000000000000000,
+      "output_wei": 98989463432878910,
+      "gross_wei": -1010536567121090,
+      "net_budget_wei": -1023544096948306,
+      "min_output_wei": 100014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        100
+      ],
+      "pools": [
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319",
+        "0x4c1e404a013bf1917faf2dbf5e5cef3e9bafb5aa"
+      ],
+      "input_wei": 100000000000000000,
+      "output_wei": 98897665876609519,
+      "gross_wei": -1102334123390481,
+      "net_budget_wei": -1115341653217697,
+      "min_output_wei": 100014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        100,
+        0
+      ],
+      "pools": [
+        "0x4c1e404a013bf1917faf2dbf5e5cef3e9bafb5aa",
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319"
+      ],
+      "input_wei": 100000000000000000,
+      "output_wei": 98711630921671651,
+      "gross_wei": -1288369078328349,
+      "net_budget_wei": -1301376608155565,
+      "min_output_wei": 100014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "AERO",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        3000
+      ],
+      "pools": [
+        "0x7f670f78b17dec44d5ef68a48740b6f8849cc2e6",
+        "0x3d5d143381916280ff91407febeb52f2b60f33cf"
+      ],
+      "input_wei": 100000000000000000,
+      "output_wei": 97985220431629702,
+      "gross_wei": -2014779568370298,
+      "net_budget_wei": -2027787098197514,
+      "min_output_wei": 100014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        100
+      ],
+      "pools": [
+        "0xcdac0d6c6c59727a65f871236188350531885c43",
+        "0xb4cb800910b228ed3d0834cf79d697127bbb00e5"
+      ],
+      "input_wei": 1000000000000000000,
+      "output_wei": 992442222699701869,
+      "gross_wei": -7557777300298131,
+      "net_budget_wei": -7570784830125347,
+      "min_output_wei": 1000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        500
+      ],
+      "pools": [
+        "0xcdac0d6c6c59727a65f871236188350531885c43",
+        "0xd0b53d9277642d899df5c87a3966a349a798f224"
+      ],
+      "input_wei": 1000000000000000000,
+      "output_wei": 992432321584542640,
+      "gross_wei": -7567678415457360,
+      "net_budget_wei": -7580685945284576,
+      "min_output_wei": 1000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "AERO",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        100,
+        0
+      ],
+      "pools": [
+        "0x18ec0afa38e54850f51f03a673352ddd0fffd8ba",
+        "0x7f670f78b17dec44d5ef68a48740b6f8849cc2e6"
+      ],
+      "input_wei": 10000000000000000,
+      "output_wei": 2243936974763967,
+      "gross_wei": -7756063025236033,
+      "net_budget_wei": -7769070555063249,
+      "min_output_wei": 10014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        3000
+      ],
+      "pools": [
+        "0xcdac0d6c6c59727a65f871236188350531885c43",
+        "0x6c561b446416e1a00e8e93e221854d6ea4171372"
+      ],
+      "input_wei": 1000000000000000000,
+      "output_wei": 991130382567006901,
+      "gross_wei": -8869617432993099,
+      "net_budget_wei": -8882624962820315,
+      "min_output_wei": 1000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        100,
+        0
+      ],
+      "pools": [
+        "0xb4cb800910b228ed3d0834cf79d697127bbb00e5",
+        "0xcdac0d6c6c59727a65f871236188350531885c43"
+      ],
+      "input_wei": 1000000000000000000,
+      "output_wei": 990520165663289998,
+      "gross_wei": -9479834336710002,
+      "net_budget_wei": -9492841866537218,
+      "min_output_wei": 1000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        500,
+        0
+      ],
+      "pools": [
+        "0xd0b53d9277642d899df5c87a3966a349a798f224",
+        "0xcdac0d6c6c59727a65f871236188350531885c43"
+      ],
+      "input_wei": 1000000000000000000,
+      "output_wei": 990444074108083178,
+      "gross_wei": -9555925891916822,
+      "net_budget_wei": -9568933421744038,
+      "min_output_wei": 1000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "AERO",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        100
+      ],
+      "pools": [
+        "0x7f670f78b17dec44d5ef68a48740b6f8849cc2e6",
+        "0x18ec0afa38e54850f51f03a673352ddd0fffd8ba"
+      ],
+      "input_wei": 10000000000000000,
+      "output_wei": 89185240648544,
+      "gross_wei": -9910814759351456,
+      "net_budget_wei": -9923822289178672,
+      "min_output_wei": 10014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        3000,
+        0
+      ],
+      "pools": [
+        "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+        "0xcdac0d6c6c59727a65f871236188350531885c43"
+      ],
+      "input_wei": 1000000000000000000,
+      "output_wei": 986917016506745420,
+      "gross_wei": -13082983493254580,
+      "net_budget_wei": -13095991023081796,
+      "min_output_wei": 1000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "AERO",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        3000,
+        0
+      ],
+      "pools": [
+        "0x3d5d143381916280ff91407febeb52f2b60f33cf",
+        "0x7f670f78b17dec44d5ef68a48740b6f8849cc2e6"
+      ],
+      "input_wei": 1000000000000000000,
+      "output_wei": 986432763528985249,
+      "gross_wei": -13567236471014751,
+      "net_budget_wei": -13580244000841967,
+      "min_output_wei": 1000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "AERO",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        3000
+      ],
+      "pools": [
+        "0x7f670f78b17dec44d5ef68a48740b6f8849cc2e6",
+        "0x3d5d143381916280ff91407febeb52f2b60f33cf"
+      ],
+      "input_wei": 1000000000000000000,
+      "output_wei": 973567107726298946,
+      "gross_wei": -26432892273701054,
+      "net_budget_wei": -26445899803528270,
+      "min_output_wei": 1000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        500
+      ],
+      "pools": [
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319",
+        "0x7aea2e8a3843516afa07293a10ac8e49906dabd1"
+      ],
+      "input_wei": 1000000000000000000,
+      "output_wei": 960420955818771878,
+      "gross_wei": -39579044181228122,
+      "net_budget_wei": -39592051711055338,
+      "min_output_wei": 1000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        500,
+        0
+      ],
+      "pools": [
+        "0x7aea2e8a3843516afa07293a10ac8e49906dabd1",
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319"
+      ],
+      "input_wei": 1000000000000000000,
+      "output_wei": 958246917230503497,
+      "gross_wei": -41753082769496503,
+      "net_budget_wei": -41766090299323719,
+      "min_output_wei": 1000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        3000
+      ],
+      "pools": [
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319",
+        "0x8c7080564b5a792a33ef2fd473fba6364d5495e5"
+      ],
+      "input_wei": 1000000000000000000,
+      "output_wei": 957168245780814428,
+      "gross_wei": -42831754219185572,
+      "net_budget_wei": -42844761749012788,
+      "min_output_wei": 1000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        3000,
+        0
+      ],
+      "pools": [
+        "0x8c7080564b5a792a33ef2fd473fba6364d5495e5",
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319"
+      ],
+      "input_wei": 1000000000000000000,
+      "output_wei": 956728554939153587,
+      "gross_wei": -43271445060846413,
+      "net_budget_wei": -43284452590673629,
+      "min_output_wei": 1000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        100
+      ],
+      "pools": [
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319",
+        "0x4c1e404a013bf1917faf2dbf5e5cef3e9bafb5aa"
+      ],
+      "input_wei": 1000000000000000000,
+      "output_wei": 915849453452574882,
+      "gross_wei": -84150546547425118,
+      "net_budget_wei": -84163554077252334,
+      "min_output_wei": 1000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        100,
+        0
+      ],
+      "pools": [
+        "0x4c1e404a013bf1917faf2dbf5e5cef3e9bafb5aa",
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319"
+      ],
+      "input_wei": 1000000000000000000,
+      "output_wei": 914034085007942876,
+      "gross_wei": -85965914992057124,
+      "net_budget_wei": -85978922521884340,
+      "min_output_wei": 1000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "AERO",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        100,
+        0
+      ],
+      "pools": [
+        "0x18ec0afa38e54850f51f03a673352ddd0fffd8ba",
+        "0x7f670f78b17dec44d5ef68a48740b6f8849cc2e6"
+      ],
+      "input_wei": 100000000000000000,
+      "output_wei": 2244168409666467,
+      "gross_wei": -97755831590333533,
+      "net_budget_wei": -97768839120160749,
+      "min_output_wei": 100014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "AERO",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        100
+      ],
+      "pools": [
+        "0x7f670f78b17dec44d5ef68a48740b6f8849cc2e6",
+        "0x18ec0afa38e54850f51f03a673352ddd0fffd8ba"
+      ],
+      "input_wei": 100000000000000000,
+      "output_wei": 89354342678987,
+      "gross_wei": -99910645657321013,
+      "net_budget_wei": -99923653187148229,
+      "min_output_wei": 100014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        500
+      ],
+      "pools": [
+        "0xcdac0d6c6c59727a65f871236188350531885c43",
+        "0xd0b53d9277642d899df5c87a3966a349a798f224"
+      ],
+      "input_wei": 5000000000000000000,
+      "output_wei": 4863273928656866977,
+      "gross_wei": -136726071343133023,
+      "net_budget_wei": -136739078872960239,
+      "min_output_wei": 5000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        3000
+      ],
+      "pools": [
+        "0xcdac0d6c6c59727a65f871236188350531885c43",
+        "0x6c561b446416e1a00e8e93e221854d6ea4171372"
+      ],
+      "input_wei": 5000000000000000000,
+      "output_wei": 4857902229360915195,
+      "gross_wei": -142097770639084805,
+      "net_budget_wei": -142110778168912021,
+      "min_output_wei": 5000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        100
+      ],
+      "pools": [
+        "0xcdac0d6c6c59727a65f871236188350531885c43",
+        "0xb4cb800910b228ed3d0834cf79d697127bbb00e5"
+      ],
+      "input_wei": 5000000000000000000,
+      "output_wei": 4856764336181751485,
+      "gross_wei": -143235663818248515,
+      "net_budget_wei": -143248671348075731,
+      "min_output_wei": 5000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        500,
+        0
+      ],
+      "pools": [
+        "0xd0b53d9277642d899df5c87a3966a349a798f224",
+        "0xcdac0d6c6c59727a65f871236188350531885c43"
+      ],
+      "input_wei": 5000000000000000000,
+      "output_wei": 4853631899190647698,
+      "gross_wei": -146368100809352302,
+      "net_budget_wei": -146381108339179518,
+      "min_output_wei": 5000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        100,
+        0
+      ],
+      "pools": [
+        "0xb4cb800910b228ed3d0834cf79d697127bbb00e5",
+        "0xcdac0d6c6c59727a65f871236188350531885c43"
+      ],
+      "input_wei": 5000000000000000000,
+      "output_wei": 4846634531342975997,
+      "gross_wei": -153365468657024003,
+      "net_budget_wei": -153378476186851219,
+      "min_output_wei": 5000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        3000,
+        0
+      ],
+      "pools": [
+        "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+        "0xcdac0d6c6c59727a65f871236188350531885c43"
+      ],
+      "input_wei": 5000000000000000000,
+      "output_wei": 4837738189477099062,
+      "gross_wei": -162261810522900938,
+      "net_budget_wei": -162274818052728154,
+      "min_output_wei": 5000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "AERO",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        3000,
+        0
+      ],
+      "pools": [
+        "0x3d5d143381916280ff91407febeb52f2b60f33cf",
+        "0x7f670f78b17dec44d5ef68a48740b6f8849cc2e6"
+      ],
+      "input_wei": 5000000000000000000,
+      "output_wei": 4795490283308635692,
+      "gross_wei": -204509716691364308,
+      "net_budget_wei": -204522724221191524,
+      "min_output_wei": 5000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "AERO",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        3000
+      ],
+      "pools": [
+        "0x7f670f78b17dec44d5ef68a48740b6f8849cc2e6",
+        "0x3d5d143381916280ff91407febeb52f2b60f33cf"
+      ],
+      "input_wei": 5000000000000000000,
+      "output_wei": 4732907334263251134,
+      "gross_wei": -267092665736748866,
+      "net_budget_wei": -267105673266576082,
+      "min_output_wei": 5000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        500
+      ],
+      "pools": [
+        "0xcdac0d6c6c59727a65f871236188350531885c43",
+        "0xd0b53d9277642d899df5c87a3966a349a798f224"
+      ],
+      "input_wei": 10000000000000000000,
+      "output_wei": 9490150202656347874,
+      "gross_wei": -509849797343652126,
+      "net_budget_wei": -509862804873479342,
+      "min_output_wei": 10000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        3000
+      ],
+      "pools": [
+        "0xcdac0d6c6c59727a65f871236188350531885c43",
+        "0x6c561b446416e1a00e8e93e221854d6ea4171372"
+      ],
+      "input_wei": 10000000000000000000,
+      "output_wei": 9482014837832986070,
+      "gross_wei": -517985162167013930,
+      "net_budget_wei": -517998169696841146,
+      "min_output_wei": 10000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        500,
+        0
+      ],
+      "pools": [
+        "0xd0b53d9277642d899df5c87a3966a349a798f224",
+        "0xcdac0d6c6c59727a65f871236188350531885c43"
+      ],
+      "input_wei": 10000000000000000000,
+      "output_wei": 9471564309813494856,
+      "gross_wei": -528435690186505144,
+      "net_budget_wei": -528448697716332360,
+      "min_output_wei": 10000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        100
+      ],
+      "pools": [
+        "0xcdac0d6c6c59727a65f871236188350531885c43",
+        "0xb4cb800910b228ed3d0834cf79d697127bbb00e5"
+      ],
+      "input_wei": 10000000000000000000,
+      "output_wei": 9463602627656435520,
+      "gross_wei": -536397372343564480,
+      "net_budget_wei": -536410379873391696,
+      "min_output_wei": 10000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        3000,
+        0
+      ],
+      "pools": [
+        "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+        "0xcdac0d6c6c59727a65f871236188350531885c43"
+      ],
+      "input_wei": 10000000000000000000,
+      "output_wei": 9443794748683384653,
+      "gross_wei": -556205251316615347,
+      "net_budget_wei": -556218258846442563,
+      "min_output_wei": 10000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "USDC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        100,
+        0
+      ],
+      "pools": [
+        "0xb4cb800910b228ed3d0834cf79d697127bbb00e5",
+        "0xcdac0d6c6c59727a65f871236188350531885c43"
+      ],
+      "input_wei": 10000000000000000000,
+      "output_wei": 9441988275563750310,
+      "gross_wei": -558011724436249690,
+      "net_budget_wei": -558024731966076906,
+      "min_output_wei": 10000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "AERO",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        3000,
+        0
+      ],
+      "pools": [
+        "0x3d5d143381916280ff91407febeb52f2b60f33cf",
+        "0x7f670f78b17dec44d5ef68a48740b6f8849cc2e6"
+      ],
+      "input_wei": 10000000000000000000,
+      "output_wei": 9270345957346034644,
+      "gross_wei": -729654042653965356,
+      "net_budget_wei": -729667050183792572,
+      "min_output_wei": 10000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        500
+      ],
+      "pools": [
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319",
+        "0x7aea2e8a3843516afa07293a10ac8e49906dabd1"
+      ],
+      "input_wei": 5000000000000000000,
+      "output_wei": 4178237491437060617,
+      "gross_wei": -821762508562939383,
+      "net_budget_wei": -821775516092766599,
+      "min_output_wei": 5000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        500,
+        0
+      ],
+      "pools": [
+        "0x7aea2e8a3843516afa07293a10ac8e49906dabd1",
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319"
+      ],
+      "input_wei": 5000000000000000000,
+      "output_wei": 4169644920312647646,
+      "gross_wei": -830355079687352354,
+      "net_budget_wei": -830368087217179570,
+      "min_output_wei": 5000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        3000
+      ],
+      "pools": [
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319",
+        "0x8c7080564b5a792a33ef2fd473fba6364d5495e5"
+      ],
+      "input_wei": 5000000000000000000,
+      "output_wei": 4163879123798299534,
+      "gross_wei": -836120876201700466,
+      "net_budget_wei": -836133883731527682,
+      "min_output_wei": 5000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        3000,
+        0
+      ],
+      "pools": [
+        "0x8c7080564b5a792a33ef2fd473fba6364d5495e5",
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319"
+      ],
+      "input_wei": 5000000000000000000,
+      "output_wei": 4163679295656615845,
+      "gross_wei": -836320704343384155,
+      "net_budget_wei": -836333711873211371,
+      "min_output_wei": 5000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "AERO",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        3000
+      ],
+      "pools": [
+        "0x7f670f78b17dec44d5ef68a48740b6f8849cc2e6",
+        "0x3d5d143381916280ff91407febeb52f2b60f33cf"
+      ],
+      "input_wei": 10000000000000000000,
+      "output_wei": 9148793226554396554,
+      "gross_wei": -851206773445603446,
+      "net_budget_wei": -851219780975430662,
+      "min_output_wei": 10000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "AERO",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        100,
+        0
+      ],
+      "pools": [
+        "0x18ec0afa38e54850f51f03a673352ddd0fffd8ba",
+        "0x7f670f78b17dec44d5ef68a48740b6f8849cc2e6"
+      ],
+      "input_wei": 1000000000000000000,
+      "output_wei": 2244185465516784,
+      "gross_wei": -997755814534483216,
+      "net_budget_wei": -997768822064310432,
+      "min_output_wei": 1000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "AERO",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        100
+      ],
+      "pools": [
+        "0x7f670f78b17dec44d5ef68a48740b6f8849cc2e6",
+        "0x18ec0afa38e54850f51f03a673352ddd0fffd8ba"
+      ],
+      "input_wei": 1000000000000000000,
+      "output_wei": 89371240657107,
+      "gross_wei": -999910628759342893,
+      "net_budget_wei": -999923636289170109,
+      "min_output_wei": 1000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        500
+      ],
+      "pools": [
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319",
+        "0x7aea2e8a3843516afa07293a10ac8e49906dabd1"
+      ],
+      "input_wei": 10000000000000000000,
+      "output_wei": 7189018084486458901,
+      "gross_wei": -2810981915513541099,
+      "net_budget_wei": -2810994923043368315,
+      "min_output_wei": 10000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        500,
+        0
+      ],
+      "pools": [
+        "0x7aea2e8a3843516afa07293a10ac8e49906dabd1",
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319"
+      ],
+      "input_wei": 10000000000000000000,
+      "output_wei": 7175630588124386598,
+      "gross_wei": -2824369411875613402,
+      "net_budget_wei": -2824382419405440618,
+      "min_output_wei": 10000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        3000,
+        0
+      ],
+      "pools": [
+        "0x8c7080564b5a792a33ef2fd473fba6364d5495e5",
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319"
+      ],
+      "input_wei": 10000000000000000000,
+      "output_wei": 7166394252611071543,
+      "gross_wei": -2833605747388928457,
+      "net_budget_wei": -2833618754918755673,
+      "min_output_wei": 10000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        3000
+      ],
+      "pools": [
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319",
+        "0x8c7080564b5a792a33ef2fd473fba6364d5495e5"
+      ],
+      "input_wei": 10000000000000000000,
+      "output_wei": 7163979376821481780,
+      "gross_wei": -2836020623178518220,
+      "net_budget_wei": -2836033630708345436,
+      "min_output_wei": 10000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        100,
+        0
+      ],
+      "pools": [
+        "0x4c1e404a013bf1917faf2dbf5e5cef3e9bafb5aa",
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319"
+      ],
+      "input_wei": 5000000000000000000,
+      "output_wei": 1488870265573507091,
+      "gross_wei": -3511129734426492909,
+      "net_budget_wei": -3511142741956320125,
+      "min_output_wei": 5000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        100
+      ],
+      "pools": [
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319",
+        "0x4c1e404a013bf1917faf2dbf5e5cef3e9bafb5aa"
+      ],
+      "input_wei": 5000000000000000000,
+      "output_wei": 1335191622006189757,
+      "gross_wei": -3664808377993810243,
+      "net_budget_wei": -3664821385523637459,
+      "min_output_wei": 5000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "AERO",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        100,
+        0
+      ],
+      "pools": [
+        "0x18ec0afa38e54850f51f03a673352ddd0fffd8ba",
+        "0x7f670f78b17dec44d5ef68a48740b6f8849cc2e6"
+      ],
+      "input_wei": 5000000000000000000,
+      "output_wei": 2244186942200217,
+      "gross_wei": -4997755813057799783,
+      "net_budget_wei": -4997768820587626999,
+      "min_output_wei": 5000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "AERO",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        100
+      ],
+      "pools": [
+        "0x7f670f78b17dec44d5ef68a48740b6f8849cc2e6",
+        "0x18ec0afa38e54850f51f03a673352ddd0fffd8ba"
+      ],
+      "input_wei": 5000000000000000000,
+      "output_wei": 89372742592058,
+      "gross_wei": -4999910627257407942,
+      "net_budget_wei": -4999923634787235158,
+      "min_output_wei": 5000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        100,
+        0
+      ],
+      "pools": [
+        "0x4c1e404a013bf1917faf2dbf5e5cef3e9bafb5aa",
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319"
+      ],
+      "input_wei": 10000000000000000000,
+      "output_wei": 1488870265573507091,
+      "gross_wei": -8511129734426492909,
+      "net_budget_wei": -8511142741956320125,
+      "min_output_wei": 10000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "cbBTC",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        100
+      ],
+      "pools": [
+        "0x2578365b3dfa7ffe60108e181efb79feddec2319",
+        "0x4c1e404a013bf1917faf2dbf5e5cef3e9bafb5aa"
+      ],
+      "input_wei": 10000000000000000000,
+      "output_wei": 1335191622006189757,
+      "gross_wei": -8664808377993810243,
+      "net_budget_wei": -8664821385523637459,
+      "min_output_wei": 10000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "AERO",
+      "buy": "Uniswap V3",
+      "sell": "Aerodrome volatile",
+      "fees_v3": [
+        100,
+        0
+      ],
+      "pools": [
+        "0x18ec0afa38e54850f51f03a673352ddd0fffd8ba",
+        "0x7f670f78b17dec44d5ef68a48740b6f8849cc2e6"
+      ],
+      "input_wei": 10000000000000000000,
+      "output_wei": 2244187126345307,
+      "gross_wei": -9997755812873654693,
+      "net_budget_wei": -9997768820403481909,
+      "min_output_wei": 10000014007529827216,
+      "passes_profit_floor": false
+    },
+    {
+      "asset": "AERO",
+      "buy": "Aerodrome volatile",
+      "sell": "Uniswap V3",
+      "fees_v3": [
+        0,
+        100
+      ],
+      "pools": [
+        "0x7f670f78b17dec44d5ef68a48740b6f8849cc2e6",
+        "0x18ec0afa38e54850f51f03a673352ddd0fffd8ba"
+      ],
+      "input_wei": 10000000000000000000,
+      "output_wei": 89372930332675,
+      "gross_wei": -9999910627069667325,
+      "net_budget_wei": -9999923634599494541,
+      "min_output_wei": 10000014007529827216,
+      "passes_profit_floor": false
+    }
+  ]
+}

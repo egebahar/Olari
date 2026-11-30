@@ -1,0 +1,5 @@
+# HyperAgent Uygulama
+
+Başlangıç noktası: hyperagent_events/BASLA.txt
+Çalıştırma: python hyperagent_events/event_study.py 26512427 26512428 26512429
+Bu paket yalnızca okuma ve simülasyon yapar. Özel anahtar veya gerçek işlem gönderimi içermez.
